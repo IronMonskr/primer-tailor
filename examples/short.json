@@ -1,0 +1,6 @@
+{
+  "task": "design",
+  "target": "BRAF-V600E",
+  "assembly": "GRCh38",
+  "mode": "short"
+}

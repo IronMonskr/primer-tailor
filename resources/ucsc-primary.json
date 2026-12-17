@@ -1,0 +1,198 @@
+{
+  "hg19": {
+    "chr1": {
+      "length": 249250621,
+      "md5": "e103808b81f7d0a52353dee92d2ff164"
+    },
+    "chr10": {
+      "length": 135534747,
+      "md5": "508a1e86cc0f64257dd0c9775462eebf"
+    },
+    "chr11": {
+      "length": 135006516,
+      "md5": "63201d72077ec57d03582be7104d483f"
+    },
+    "chr12": {
+      "length": 133851895,
+      "md5": "3580abf7788b335755f4172aff5c343b"
+    },
+    "chr13": {
+      "length": 115169878,
+      "md5": "a48e9c56b167edc089df7ab141001e5d"
+    },
+    "chr14": {
+      "length": 107349540,
+      "md5": "4376df28ef2090e079581ea81a7dd2e6"
+    },
+    "chr15": {
+      "length": 102531392,
+      "md5": "2e8a6f32e876aad1e431fde3d296f1a3"
+    },
+    "chr16": {
+      "length": 90354753,
+      "md5": "48466e0aa58f3be5802ad8e6b692cbec"
+    },
+    "chr17": {
+      "length": 81195210,
+      "md5": "ee98e8346d23ccd91fb7ef60e9ccede9"
+    },
+    "chr18": {
+      "length": 78077248,
+      "md5": "571f5e0300b79a95c47849851ae191ff"
+    },
+    "chr19": {
+      "length": 59128983,
+      "md5": "173b9cc2ec39c73668480f4f25701bc3"
+    },
+    "chr2": {
+      "length": 243199373,
+      "md5": "1946d3b6b9cf0e8f15f014fe63c75eac"
+    },
+    "chr20": {
+      "length": 63025520,
+      "md5": "f8205d1d1758b5d6c6f5a27130c8e339"
+    },
+    "chr21": {
+      "length": 48129895,
+      "md5": "26cdd5a3a539b63930752604feb2912b"
+    },
+    "chr22": {
+      "length": 51304566,
+      "md5": "2baab477ebcc5a0f4163608ec93e4744"
+    },
+    "chr3": {
+      "length": 198022430,
+      "md5": "9f199c648332571687e8c64e4c584397"
+    },
+    "chr4": {
+      "length": 191154276,
+      "md5": "da9d6307ffedb6f7dd44713ac17e65e5"
+    },
+    "chr5": {
+      "length": 180915260,
+      "md5": "95488cfaab43ddd45985d88c6666dad0"
+    },
+    "chr6": {
+      "length": 171115067,
+      "md5": "bd20fdafbdce6e7c09a6fdc05d8ee639"
+    },
+    "chr7": {
+      "length": 159138663,
+      "md5": "9cae8bfb66ff722942b2618eb5f4a776"
+    },
+    "chr8": {
+      "length": 146364022,
+      "md5": "db70cc0a9cef32f3a09ba5e5348a0475"
+    },
+    "chr9": {
+      "length": 141213431,
+      "md5": "cfef5926429a288174197e40c5e3c190"
+    },
+    "chrX": {
+      "length": 155270560,
+      "md5": "fc72202e734abafb9aaf19c4c9539e58"
+    },
+    "chrY": {
+      "length": 59373566,
+      "md5": "4cb6af23d522f96f2e42f32c2ab242fa"
+    }
+  },
+  "hg38": {
+    "chr1": {
+      "length": 248956422,
+      "md5": "f069c41e7cc8c2d3a7655cbb2d4186b8"
+    },
+    "chr10": {
+      "length": 133797422,
+      "md5": "b7d478cb06a84400f74a8932cd5fad0d"
+    },
+    "chr11": {
+      "length": 135086622,
+      "md5": "76542ddafa00440fb67606649e387d7a"
+    },
+    "chr12": {
+      "length": 133275309,
+      "md5": "ea464740f7571bd35d8bc4776be874fa"
+    },
+    "chr13": {
+      "length": 114364328,
+      "md5": "faddb3ad7e9c468ade70b1c88171f1eb"
+    },
+    "chr14": {
+      "length": 107043718,
+      "md5": "c970b8826b6434daa4292d95a300bfd9"
+    },
+    "chr15": {
+      "length": 101991189,
+      "md5": "fd152c2f9d14aaa1b9267e8a1d7561ff"
+    },
+    "chr16": {
+      "length": 90338345,
+      "md5": "6add68e486a69be4ae8cbbc9453cc173"
+    },
+    "chr17": {
+      "length": 83257441,
+      "md5": "023ccefd298db339159a446e88d742ac"
+    },
+    "chr18": {
+      "length": 80373285,
+      "md5": "f3c68bdafea015e6f724c3d646fa2282"
+    },
+    "chr19": {
+      "length": 58617616,
+      "md5": "5668c1a7edca32cc5d68bbeb26061d81"
+    },
+    "chr2": {
+      "length": 242193529,
+      "md5": "609cc41e8a44eb99f87839456c6ed333"
+    },
+    "chr20": {
+      "length": 64444167,
+      "md5": "1d42fbb5014b165373aca053f4f24061"
+    },
+    "chr21": {
+      "length": 46709983,
+      "md5": "184df2bd9b812b6e6b6da16c6021369e"
+    },
+    "chr22": {
+      "length": 50818468,
+      "md5": "41b47ce1cc21b558409c19b892e1c0d1"
+    },
+    "chr3": {
+      "length": 198295559,
+      "md5": "410294b87e71dbd40cf1b98fbadb443b"
+    },
+    "chr4": {
+      "length": 190214555,
+      "md5": "2a54872d6f884b8a993a7aa16db288df"
+    },
+    "chr5": {
+      "length": 181538259,
+      "md5": "69ee0b7e266a45d1b21fd665f917b009"
+    },
+    "chr6": {
+      "length": 170805979,
+      "md5": "fe629afc52a1a06468b60fde0109e32a"
+    },
+    "chr7": {
+      "length": 159345973,
+      "md5": "9c1df22d2a5ce712a410c65fb6e4aeb6"
+    },
+    "chr8": {
+      "length": 145138636,
+      "md5": "44c1556e73628c8ccbaa62ec39bae86a"
+    },
+    "chr9": {
+      "length": 138394717,
+      "md5": "f7e98217b35f5a7451f1166196b4b33c"
+    },
+    "chrX": {
+      "length": 156040895,
+      "md5": "58259f5bd35fe7e16aeec4c24ee02206"
+    },
+    "chrY": {
+      "length": 57227415,
+      "md5": "d26954bb71ff5e3b8f794fa4c61bfb15"
+    }
+  }
+}

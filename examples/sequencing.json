@@ -1,0 +1,8 @@
+{
+  "task": "design",
+  "target": "BRAF-V600E",
+  "assembly": "GRCh38",
+  "mode": "sequencing",
+  "read_bp": 75,
+  "layout": "PE"
+}

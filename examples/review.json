@@ -1,0 +1,8 @@
+{
+  "task": "review",
+  "target": "BRAF-V600E",
+  "assembly": "GRCh38",
+  "mode": "pcr",
+  "forward": "AACTGATGGGACCCACTCCA",
+  "reverse": "TGCTTGCTCTGATAGGAAAATGAG"
+}
